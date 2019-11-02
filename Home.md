@@ -1,0 +1,1 @@
+Algoritmo de compresión de Huffman: Es un algoritmo que se basa en la frecuencia de aparición de un carácter 
