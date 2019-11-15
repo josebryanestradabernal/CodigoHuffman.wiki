@@ -20,8 +20,7 @@ El programa debe ser capas de leer un archivo de texto, y comprimir lo en uno nu
 ## Programa
 El programa pretende atender el algoritmo desde un árbol binario ya que es la solución mas optima ademas permite reconstruir la tabla de equivalencias para descomprimir el archivo.
 
-La estructura del árbol binario permite fácilmente atender la definición del algoritmo, creando el  nuevo código de manera eficiente.
+La estructura del árbol binario permite fácilmente atender la definición del algoritmo, creando el  nuevo código de manera eficiente ya que las frecuencias se ordenan tal cual un árbol binario y poniendo a las ramas 0 a la izquierda y 1 a la derecha, va formado de manera automática el código para cada letra.  
 
-Entrada del programa: archivo de texto
-
-Salida del programa: archivo comprimido
+* Entrada del programa: archivo de texto
+* Salida del programa: archivo comprimido
