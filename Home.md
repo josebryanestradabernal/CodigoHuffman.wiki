@@ -23,4 +23,5 @@ El programa pretende atender el algoritmo desde un árbol binario ya que es la s
 La estructura del árbol binario permite fácilmente atender la definición del algoritmo, creando el  nuevo código de manera eficiente.
 
 Entrada del programa: archivo de texto
+
 Salida del programa: archivo comprimido
