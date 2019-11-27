@@ -15,7 +15,6 @@ El programa debe ser capas de leer un archivo de texto, y comprimir lo en uno nu
 * Sumar las frecuencias de cada rama en el nuevo elemento árbol.
 * Insertar el nuevo árbol en el lugar adecuado de la lista según la suma de frecuencias obtenida.
 7. Para asignar el nuevo código binario de cada carácter sólo hay que seguir el camino adecuado a través del árbol. Si se toma una rama cero, se añade un cero al código, si se toma una rama uno, se añade un uno.
-8. Se recodifica el fichero según los nuevos códigos.
 
 ## Programa
 El programa pretende atender el algoritmo desde un árbol binario ya que es la solución mas optima ademas permite reconstruir la tabla de equivalencias para descomprimir el archivo.
