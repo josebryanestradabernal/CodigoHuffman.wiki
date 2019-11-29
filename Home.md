@@ -26,7 +26,7 @@ La estructura del árbol binario permite fácilmente atender la definición del 
 ## Estructuras de datos usadas
 ### Lista Simplemente Ligada
 Se ocupo una lista simplemente enlazada la cual sirve para guardar los nodos de un árbol apuntando Izq y Der
-#Árbol Binario de Búsqueda
+###Árbol Binario de Búsqueda
 El algoritmo de Huffman tiene muchas formas de ser implementado, desde arboles AVL hasta simplemente Listas, pero la descripción más formal prácticamente obliga a quien lo implemente a usar un arbol ABB aunque, tampoco especifica como nombrar los nodos a la izquierda y a la derecha aunque es algo muy común usar 0 para la izquierda y 1 a la derecha, ese mismo criterio fue usado para crear la implementación del Algoritmo de  Huffman presente.
 ### Por que usar un Lista Ligada Simple y un Árbol BB ??
 La lista nos permite trabajar de manera cómoda los datos que contiene los cuales son punteros a un nodo de árbol además de ser la que mejor cubre la definición del Álgoritmo de Huffman, puede accesar a sus valores internos e incrementas su frecuencia, así como insertar en orden,o buscar, extraer el valor mínimo en la lista, etc..
